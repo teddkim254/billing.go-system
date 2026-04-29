@@ -80,7 +80,6 @@ func main() {
 	customBill := createBill()
 	promptOptions(customBill)
 
-	fmt.Println(customBill)
 	
 
 }
